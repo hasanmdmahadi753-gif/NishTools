@@ -884,6 +884,7 @@ def patch_broadcast_controller_hma(smali_path):
     with open(smali_path, "w", encoding="utf-8") as f:
         f.write(text)
     print(f"  [patched] {smali_path}")
+    print(f"  [patched] {smali_path}")
 
 
 def patch_accessibility_manager_hma(smali_path):
